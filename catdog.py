@@ -54,7 +54,7 @@ async def predict(file: UploadFile=File(...)):
 
 @app.get("/")
 def home():
-    return {"message": "Cat-Dog Histogram Classifier API is running!"}
+    return {"message": "Cat-Dog Classifier API is running!"}
 
 if __name__ == "__main__":
     uvicorn.run(app, port=8000)
